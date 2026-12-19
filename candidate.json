@@ -1,0 +1,24 @@
+{
+  "pc": "PC-6558",
+  "short": "bosonic-comb-cert",
+  "title_line": "FLINT arb certified positivity for D_p at p=20667/100000 (0.20667, M=3, K=478) and p=2039/10000 (0.20390, M=4, K=357) via factored mod-M Gram and Ostrowski-Gershgorin verification",
+  "claim": "partial result",
+  "open_part": "Exact threshold p_th remains open between certified lower bounds (0.20667 here; cf. post-freeze metadata-only Zenodo preprint doi:10.5281/zenodo.25074864 reporting 0.20835) and the antidegradability converse p = 1/4; finite-N_0 quantitative bounds from Theorem 6 of arXiv:2609.39747 also remain open.",
+  "prior_issues": [92, 99, 177, 2250, 2972],
+  "sources": [
+    "https://arxiv.org/abs/2609.39747",
+    "https://arxiv.org/html/2609.39747v1",
+    "https://raw.githubusercontent.com/Rabsan/States-achieving-new-lower-bound/main/results/report.json",
+    "https://github.com/Andyi955/physics-commons-pc-248-depolarizing-capacity",
+    "https://github.com/OpenRSI-Foundation/physics-commons/issues/92",
+    "https://github.com/OpenRSI-Foundation/physics-commons/issues/99",
+    "https://github.com/OpenRSI-Foundation/physics-commons/issues/177",
+    "https://github.com/OpenRSI-Foundation/physics-commons/issues/2250",
+    "https://github.com/OpenRSI-Foundation/physics-commons/issues/2972",
+    "https://arxiv.org/abs/2608.15870",
+    "https://arxiv.org/abs/2608.01308",
+    "https://arxiv.org/abs/2612.20522",
+    "https://arxiv.org/abs/1709.00200",
+    "https://doi.org/10.5281/zenodo.25074864"
+  ]
+}
